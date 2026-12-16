@@ -1,0 +1,286 @@
+trimestre_movil,anio,mes,sst_total_c,oni,fecha,fase_enos,episodio_enos
+DJF,2003,1,27.51,0.9,2003-01-01,El Niño,El Niño 2002/03
+JFM,2003,2,27.39,0.59,2003-02-01,El Niño,El Niño 2002/03
+FMA,2003,3,27.61,0.38,2003-03-01,Neutral,Condición Neutral
+MAM,2003,4,27.62,-0.01,2003-04-01,Neutral,Condición Neutral
+AMJ,2003,5,27.6,-0.18,2003-05-01,Neutral,Condición Neutral
+MJJ,2003,6,27.47,-0.13,2003-06-01,Neutral,Condición Neutral
+JJA,2003,7,27.38,0.09,2003-07-01,Neutral,Condición Neutral
+JAS,2003,8,27.13,0.14,2003-08-01,Neutral,Condición Neutral
+ASO,2003,9,27.05,0.23,2003-09-01,Neutral,Condición Neutral
+SON,2003,10,27.0,0.23,2003-10-01,Neutral,Condición Neutral
+OND,2003,11,27.02,0.29,2003-11-01,Neutral,Condición Neutral
+NDJ,2003,12,26.93,0.29,2003-12-01,Neutral,Condición Neutral
+DJF,2004,1,26.95,0.34,2004-01-01,Neutral,Condición Neutral
+JFM,2004,2,27.06,0.27,2004-02-01,Neutral,Condición Neutral
+FMA,2004,3,27.41,0.19,2004-03-01,Neutral,Condición Neutral
+MAM,2004,4,27.72,0.1,2004-04-01,Neutral,Condición Neutral
+AMJ,2004,5,27.9,0.12,2004-05-01,Neutral,Condición Neutral
+MJJ,2004,6,27.83,0.22,2004-06-01,Neutral,Condición Neutral
+JJA,2004,7,27.67,0.39,2004-07-01,Neutral,Condición Neutral
+JAS,2004,8,27.53,0.54,2004-08-01,El Niño,El Niño 2004/05
+ASO,2004,9,27.4,0.58,2004-09-01,El Niño,El Niño 2004/05
+SON,2004,10,27.38,0.61,2004-10-01,El Niño,El Niño 2004/05
+OND,2004,11,27.37,0.64,2004-11-01,El Niño,El Niño 2004/05
+NDJ,2004,12,27.34,0.71,2004-12-01,El Niño,El Niño 2004/05
+DJF,2005,1,27.23,0.62,2005-01-01,El Niño,El Niño 2004/05
+JFM,2005,2,27.35,0.55,2005-02-01,El Niño,El Niño 2004/05
+FMA,2005,3,27.62,0.4,2005-03-01,Neutral,Condición Neutral
+MAM,2005,4,27.99,0.37,2005-04-01,Neutral,Condición Neutral
+AMJ,2005,5,28.05,0.27,2005-05-01,Neutral,Condición Neutral
+MJJ,2005,6,27.7,0.09,2005-06-01,Neutral,Condición Neutral
+JJA,2005,7,27.24,-0.04,2005-07-01,Neutral,Condición Neutral
+JAS,2005,8,26.85,-0.14,2005-08-01,Neutral,Condición Neutral
+ASO,2005,9,26.71,-0.11,2005-09-01,Neutral,Condición Neutral
+SON,2005,10,26.5,-0.27,2005-10-01,Neutral,Condición Neutral
+OND,2005,11,26.16,-0.57,2005-11-01,La Niña,La Niña 2005/06
+NDJ,2005,12,25.86,-0.82,2005-12-01,La Niña,La Niña 2005/06
+DJF,2006,1,25.83,-0.86,2006-01-01,La Niña,La Niña 2005/06
+JFM,2006,2,26.11,-0.8,2006-02-01,La Niña,La Niña 2005/06
+FMA,2006,3,26.71,-0.63,2006-03-01,La Niña,La Niña 2005/06
+MAM,2006,4,27.28,-0.45,2006-04-01,Neutral,Condición Neutral
+AMJ,2006,5,27.69,-0.19,2006-05-01,Neutral,Condición Neutral
+MJJ,2006,6,27.63,-0.05,2006-06-01,Neutral,Condición Neutral
+JJA,2006,7,27.45,0.12,2006-07-01,Neutral,Condición Neutral
+JAS,2006,8,27.32,0.33,2006-08-01,Neutral,Condición Neutral
+ASO,2006,9,27.34,0.54,2006-09-01,El Niño,El Niño 2006/07
+SON,2006,10,27.47,0.71,2006-10-01,El Niño,El Niño 2006/07
+OND,2006,11,27.6,0.88,2006-11-01,El Niño,El Niño 2006/07
+NDJ,2006,12,27.55,0.88,2006-12-01,El Niño,El Niño 2006/07
+DJF,2007,1,27.3,0.62,2007-01-01,El Niño,El Niño 2006/07
+JFM,2007,2,27.1,0.19,2007-02-01,Neutral,Condición Neutral
+FMA,2007,3,27.22,-0.12,2007-03-01,Neutral,Condición Neutral
+MAM,2007,4,27.41,-0.32,2007-04-01,Neutral,Condición Neutral
+AMJ,2007,5,27.54,-0.34,2007-05-01,Neutral,Condición Neutral
+MJJ,2007,6,27.27,-0.41,2007-06-01,Neutral,Condición Neutral
+JJA,2007,7,26.84,-0.49,2007-07-01,Neutral,Condición Neutral
+JAS,2007,8,26.22,-0.77,2007-08-01,La Niña,La Niña 2007/08
+ASO,2007,9,25.75,-1.05,2007-09-01,La Niña,La Niña 2007/08
+SON,2007,10,25.38,-1.38,2007-10-01,La Niña,La Niña 2007/08
+OND,2007,11,25.15,-1.57,2007-11-01,La Niña,La Niña 2007/08
+NDJ,2007,12,24.95,-1.72,2007-12-01,La Niña,La Niña 2007/08
+DJF,2008,1,24.92,-1.76,2008-01-01,La Niña,La Niña 2007/08
+JFM,2008,2,25.29,-1.61,2008-02-01,La Niña,La Niña 2007/08
+FMA,2008,3,25.97,-1.37,2008-03-01,La Niña,La Niña 2007/08
+MAM,2008,4,26.69,-1.05,2008-04-01,La Niña,La Niña 2007/08
+AMJ,2008,5,27.03,-0.85,2008-05-01,La Niña,La Niña 2007/08
+MJJ,2008,6,27.13,-0.56,2008-06-01,La Niña,La Niña 2007/08
+JJA,2008,7,26.99,-0.33,2008-07-01,Neutral,Condición Neutral
+JAS,2008,8,26.78,-0.2,2008-08-01,Neutral,Condición Neutral
+ASO,2008,9,26.55,-0.25,2008-09-01,Neutral,Condición Neutral
+SON,2008,10,26.4,-0.36,2008-10-01,Neutral,Condición Neutral
+OND,2008,11,26.15,-0.57,2008-11-01,La Niña,La Niña 2008/09
+NDJ,2008,12,25.87,-0.79,2008-12-01,La Niña,La Niña 2008/09
+DJF,2009,1,25.79,-0.89,2009-01-01,La Niña,La Niña 2008/09
+JFM,2009,2,26.07,-0.84,2009-02-01,La Niña,La Niña 2008/09
+FMA,2009,3,26.71,-0.63,2009-03-01,La Niña,La Niña 2008/09
+MAM,2009,4,27.38,-0.35,2009-04-01,Neutral,Condición Neutral
+AMJ,2009,5,27.91,0.03,2009-05-01,Neutral,Condición Neutral
+MJJ,2009,6,28.03,0.34,2009-06-01,Neutral,Condición Neutral
+JJA,2009,7,27.82,0.5,2009-07-01,El Niño,El Niño 2009/10
+JAS,2009,8,27.55,0.56,2009-08-01,El Niño,El Niño 2009/10
+ASO,2009,9,27.46,0.66,2009-09-01,El Niño,El Niño 2009/10
+SON,2009,10,27.68,0.92,2009-10-01,El Niño,El Niño 2009/10
+OND,2009,11,28.02,1.31,2009-11-01,El Niño,El Niño 2009/10
+NDJ,2009,12,28.16,1.5,2009-12-01,El Niño,El Niño 2009/10
+DJF,2010,1,28.15,1.47,2010-01-01,El Niño,El Niño 2009/10
+JFM,2010,2,28.11,1.21,2010-02-01,El Niño,El Niño 2009/10
+FMA,2010,3,28.22,0.88,2010-03-01,El Niño,El Niño 2009/10
+MAM,2010,4,28.11,0.38,2010-04-01,Neutral,Condición Neutral
+AMJ,2010,5,27.72,-0.16,2010-05-01,Neutral,Condición Neutral
+MJJ,2010,6,27.03,-0.66,2010-06-01,La Niña,La Niña 2010/11
+JJA,2010,7,26.34,-0.98,2010-07-01,La Niña,La Niña 2010/11
+JAS,2010,8,25.74,-1.24,2010-08-01,La Niña,La Niña 2010/11
+ASO,2010,9,25.37,-1.43,2010-09-01,La Niña,La Niña 2010/11
+SON,2010,10,25.21,-1.54,2010-10-01,La Niña,La Niña 2010/11
+OND,2010,11,25.14,-1.57,2010-11-01,La Niña,La Niña 2010/11
+NDJ,2010,12,25.14,-1.48,2010-12-01,La Niña,La Niña 2010/11
+DJF,2011,1,25.28,-1.29,2011-01-01,La Niña,La Niña 2010/11
+JFM,2011,2,25.72,-1.06,2011-02-01,La Niña,La Niña 2010/11
+FMA,2011,3,26.37,-0.85,2011-03-01,La Niña,La Niña 2010/11
+MAM,2011,4,26.95,-0.68,2011-04-01,La Niña,La Niña 2010/11
+AMJ,2011,5,27.29,-0.5,2011-05-01,La Niña,La Niña 2010/11
+MJJ,2011,6,27.29,-0.34,2011-06-01,Neutral,Condición Neutral
+JJA,2011,7,26.92,-0.37,2011-07-01,Neutral,Condición Neutral
+JAS,2011,8,26.45,-0.5,2011-08-01,La Niña,La Niña 2011/12
+ASO,2011,9,26.0,-0.76,2011-09-01,La Niña,La Niña 2011/12
+SON,2011,10,25.77,-0.94,2011-10-01,La Niña,La Niña 2011/12
+OND,2011,11,25.63,-1.02,2011-11-01,La Niña,La Niña 2011/12
+NDJ,2011,12,25.64,-0.92,2011-12-01,La Niña,La Niña 2011/12
+DJF,2012,1,25.84,-0.71,2012-01-01,La Niña,La Niña 2011/12
+JFM,2012,2,26.22,-0.56,2012-02-01,La Niña,La Niña 2011/12
+FMA,2012,3,26.79,-0.44,2012-03-01,Neutral,Condición Neutral
+MAM,2012,4,27.29,-0.35,2012-04-01,Neutral,Condición Neutral
+AMJ,2012,5,27.62,-0.18,2012-05-01,Neutral,Condición Neutral
+MJJ,2012,6,27.66,0.03,2012-06-01,Neutral,Condición Neutral
+JJA,2012,7,27.57,0.28,2012-07-01,Neutral,Condición Neutral
+JAS,2012,8,27.35,0.39,2012-08-01,Neutral,Condición Neutral
+ASO,2012,9,27.13,0.37,2012-09-01,Neutral,Condición Neutral
+SON,2012,10,26.99,0.28,2012-10-01,Neutral,Condición Neutral
+OND,2012,11,26.78,0.13,2012-11-01,Neutral,Condición Neutral
+NDJ,2012,12,26.53,-0.03,2012-12-01,Neutral,Condición Neutral
+DJF,2013,1,26.3,-0.24,2013-01-01,Neutral,Condición Neutral
+JFM,2013,2,26.5,-0.28,2013-02-01,Neutral,Condición Neutral
+FMA,2013,3,27.0,-0.23,2013-03-01,Neutral,Condición Neutral
+MAM,2013,4,27.43,-0.2,2013-04-01,Neutral,Condición Neutral
+AMJ,2013,5,27.49,-0.3,2013-05-01,Neutral,Condición Neutral
+MJJ,2013,6,27.24,-0.38,2013-06-01,Neutral,Condición Neutral
+JJA,2013,7,26.84,-0.45,2013-07-01,Neutral,Condición Neutral
+JAS,2013,8,26.61,-0.34,2013-08-01,Neutral,Condición Neutral
+ASO,2013,9,26.45,-0.32,2013-09-01,Neutral,Condición Neutral
+SON,2013,10,26.57,-0.14,2013-10-01,Neutral,Condición Neutral
+OND,2013,11,26.53,-0.12,2013-11-01,Neutral,Condición Neutral
+NDJ,2013,12,26.45,-0.11,2013-12-01,Neutral,Condición Neutral
+DJF,2014,1,26.31,-0.24,2014-01-01,Neutral,Condición Neutral
+JFM,2014,2,26.57,-0.21,2014-02-01,Neutral,Condición Neutral
+FMA,2014,3,27.21,-0.02,2014-03-01,Neutral,Condición Neutral
+MAM,2014,4,27.88,0.25,2014-04-01,Neutral,Condición Neutral
+AMJ,2014,5,28.14,0.35,2014-05-01,Neutral,Condición Neutral
+MJJ,2014,6,27.84,0.22,2014-06-01,Neutral,Condición Neutral
+JJA,2014,7,27.36,0.07,2014-07-01,Neutral,Condición Neutral
+JAS,2014,8,27.03,0.07,2014-08-01,Neutral,Condición Neutral
+ASO,2014,9,27.0,0.24,2014-09-01,Neutral,Condición Neutral
+SON,2014,10,27.22,0.51,2014-10-01,El Niño,El Niño 2014/16
+OND,2014,11,27.35,0.7,2014-11-01,El Niño,El Niño 2014/16
+NDJ,2014,12,27.36,0.8,2014-12-01,El Niño,El Niño 2014/16
+DJF,2015,1,27.28,0.73,2015-01-01,El Niño,El Niño 2014/16
+JFM,2015,2,27.43,0.65,2015-02-01,El Niño,El Niño 2014/16
+FMA,2015,3,27.95,0.72,2015-03-01,El Niño,El Niño 2014/16
+MAM,2015,4,28.49,0.86,2015-04-01,El Niño,El Niño 2014/16
+AMJ,2015,5,28.83,1.04,2015-05-01,El Niño,El Niño 2014/16
+MJJ,2015,6,28.82,1.19,2015-06-01,El Niño,El Niño 2014/16
+JJA,2015,7,28.73,1.44,2015-07-01,El Niño,El Niño 2014/16
+JAS,2015,8,28.69,1.73,2015-08-01,El Niño,El Niño 2014/16
+ASO,2015,9,28.79,2.02,2015-09-01,El Niño,El Niño 2014/16
+SON,2015,10,28.99,2.28,2015-10-01,El Niño,El Niño 2014/16
+OND,2015,11,29.1,2.45,2015-11-01,El Niño,El Niño 2014/16
+NDJ,2015,12,29.15,2.59,2015-12-01,El Niño,El Niño 2014/16
+DJF,2016,1,29.05,2.5,2016-01-01,El Niño,El Niño 2014/16
+JFM,2016,2,28.99,2.21,2016-02-01,El Niño,El Niño 2014/16
+FMA,2016,3,28.92,1.69,2016-03-01,El Niño,El Niño 2014/16
+MAM,2016,4,28.74,1.11,2016-04-01,El Niño,El Niño 2014/16
+AMJ,2016,5,28.37,0.57,2016-05-01,El Niño,El Niño 2014/16
+MJJ,2016,6,27.72,0.09,2016-06-01,Neutral,Condición Neutral
+JJA,2016,7,27.1,-0.19,2016-07-01,Neutral,Condición Neutral
+JAS,2016,8,26.62,-0.34,2016-08-01,Neutral,Condición Neutral
+ASO,2016,9,26.34,-0.42,2016-09-01,Neutral,Condición Neutral
+SON,2016,10,26.2,-0.51,2016-10-01,Neutral,Condición Neutral
+OND,2016,11,26.16,-0.49,2016-11-01,Neutral,Condición Neutral
+NDJ,2016,12,26.19,-0.37,2016-12-01,Neutral,Condición Neutral
+DJF,2017,1,26.47,-0.08,2017-01-01,Neutral,Condición Neutral
+JFM,2017,2,26.86,0.08,2017-02-01,Neutral,Condición Neutral
+FMA,2017,3,27.5,0.27,2017-03-01,Neutral,Condición Neutral
+MAM,2017,4,27.95,0.32,2017-04-01,Neutral,Condición Neutral
+AMJ,2017,5,28.15,0.35,2017-05-01,Neutral,Condición Neutral
+MJJ,2017,6,27.94,0.32,2017-06-01,Neutral,Condición Neutral
+JJA,2017,7,27.43,0.14,2017-07-01,Neutral,Condición Neutral
+JAS,2017,8,26.89,-0.07,2017-08-01,Neutral,Condición Neutral
+ASO,2017,9,26.54,-0.23,2017-09-01,Neutral,Condición Neutral
+SON,2017,10,26.27,-0.44,2017-10-01,Neutral,Condición Neutral
+OND,2017,11,26.04,-0.61,2017-11-01,La Niña,La Niña 2017/18
+NDJ,2017,12,25.8,-0.76,2017-12-01,La Niña,La Niña 2017/18
+DJF,2018,1,25.83,-0.71,2018-01-01,La Niña,La Niña 2017/18
+JFM,2018,2,26.11,-0.67,2018-02-01,La Niña,La Niña 2017/18
+FMA,2018,3,26.68,-0.55,2018-03-01,La Niña,La Niña 2017/18
+MAM,2018,4,27.28,-0.35,2018-04-01,Neutral,Condición Neutral
+AMJ,2018,5,27.72,-0.07,2018-05-01,Neutral,Condición Neutral
+MJJ,2018,6,27.76,0.13,2018-06-01,Neutral,Condición Neutral
+JJA,2018,7,27.49,0.2,2018-07-01,Neutral,Condición Neutral
+JAS,2018,8,27.25,0.3,2018-08-01,Neutral,Condición Neutral
+ASO,2018,9,27.28,0.52,2018-09-01,El Niño,El Niño 2018/19
+SON,2018,10,27.53,0.82,2018-10-01,El Niño,El Niño 2018/19
+OND,2018,11,27.69,1.04,2018-11-01,El Niño,El Niño 2018/19
+NDJ,2018,12,27.61,1.05,2018-12-01,El Niño,El Niño 2018/19
+DJF,2019,1,27.54,0.99,2019-01-01,El Niño,El Niño 2018/19
+JFM,2019,2,27.72,0.94,2019-02-01,El Niño,El Niño 2018/19
+FMA,2019,3,28.1,0.87,2019-03-01,El Niño,El Niño 2018/19
+MAM,2019,4,28.45,0.82,2019-04-01,El Niño,El Niño 2018/19
+AMJ,2019,5,28.5,0.71,2019-05-01,El Niño,El Niño 2018/19
+MJJ,2019,6,28.21,0.59,2019-06-01,El Niño,El Niño 2018/19
+JJA,2019,7,27.67,0.38,2019-07-01,Neutral,Condición Neutral
+JAS,2019,8,27.16,0.2,2019-08-01,Neutral,Condición Neutral
+ASO,2019,9,27.07,0.31,2019-09-01,Neutral,Condición Neutral
+SON,2019,10,27.22,0.51,2019-10-01,El Niño,El Niño 2019/20
+OND,2019,11,27.37,0.72,2019-11-01,El Niño,El Niño 2019/20
+NDJ,2019,12,27.31,0.75,2019-12-01,El Niño,El Niño 2019/20
+DJF,2020,1,27.25,0.71,2020-01-01,El Niño,El Niño 2019/20
+JFM,2020,2,27.44,0.66,2020-02-01,El Niño,El Niño 2019/20
+FMA,2020,3,27.8,0.57,2020-03-01,El Niño,El Niño 2019/20
+MAM,2020,4,27.97,0.33,2020-04-01,Neutral,Condición Neutral
+AMJ,2020,5,27.83,0.04,2020-05-01,Neutral,Condición Neutral
+MJJ,2020,6,27.45,-0.18,2020-06-01,Neutral,Condición Neutral
+JJA,2020,7,27.0,-0.29,2020-07-01,Neutral,Condición Neutral
+JAS,2020,8,26.52,-0.43,2020-08-01,Neutral,Condición Neutral
+ASO,2020,9,25.99,-0.77,2020-09-01,La Niña,La Niña 2020/21
+SON,2020,10,25.71,-1.0,2020-10-01,La Niña,La Niña 2020/21
+OND,2020,11,25.54,-1.11,2020-11-01,La Niña,La Niña 2020/21
+NDJ,2020,12,25.5,-1.06,2020-12-01,La Niña,La Niña 2020/21
+DJF,2021,1,25.55,-0.99,2021-01-01,La Niña,La Niña 2020/21
+JFM,2021,2,25.92,-0.85,2021-02-01,La Niña,La Niña 2020/21
+FMA,2021,3,26.48,-0.74,2021-03-01,La Niña,La Niña 2020/21
+MAM,2021,4,27.07,-0.56,2021-04-01,La Niña,La Niña 2020/21
+AMJ,2021,5,27.39,-0.4,2021-05-01,Neutral,Condición Neutral
+MJJ,2021,6,27.31,-0.31,2021-06-01,Neutral,Condición Neutral
+JJA,2021,7,26.95,-0.35,2021-07-01,Neutral,Condición Neutral
+JAS,2021,8,26.49,-0.46,2021-08-01,Neutral,Condición Neutral
+ASO,2021,9,26.13,-0.64,2021-09-01,La Niña,La Niña 2021/23
+SON,2021,10,25.94,-0.77,2021-10-01,La Niña,La Niña 2021/23
+OND,2021,11,25.74,-0.91,2021-11-01,La Niña,La Niña 2021/23
+NDJ,2021,12,25.73,-0.83,2021-12-01,La Niña,La Niña 2021/23
+DJF,2022,1,25.79,-0.76,2022-01-01,La Niña,La Niña 2021/23
+JFM,2022,2,26.09,-0.68,2022-02-01,La Niña,La Niña 2021/23
+FMA,2022,3,26.46,-0.77,2022-03-01,La Niña,La Niña 2021/23
+MAM,2022,4,26.77,-0.86,2022-04-01,La Niña,La Niña 2021/23
+AMJ,2022,5,26.96,-0.83,2022-05-01,La Niña,La Niña 2021/23
+MJJ,2022,6,26.9,-0.73,2022-06-01,La Niña,La Niña 2021/23
+JJA,2022,7,26.59,-0.7,2022-07-01,La Niña,La Niña 2021/23
+JAS,2022,8,26.18,-0.78,2022-08-01,La Niña,La Niña 2021/23
+ASO,2022,9,25.89,-0.87,2022-09-01,La Niña,La Niña 2021/23
+SON,2022,10,25.82,-0.89,2022-10-01,La Niña,La Niña 2021/23
+OND,2022,11,25.83,-0.82,2022-11-01,La Niña,La Niña 2021/23
+NDJ,2022,12,25.86,-0.7,2022-12-01,La Niña,La Niña 2021/23
+DJF,2023,1,26.0,-0.55,2023-01-01,La Niña,La Niña 2021/23
+JFM,2023,2,26.45,-0.33,2023-02-01,Neutral,Condición Neutral
+FMA,2023,3,27.12,-0.11,2023-03-01,Neutral,Condición Neutral
+MAM,2023,4,27.82,0.19,2023-04-01,Neutral,Condición Neutral
+AMJ,2023,5,28.25,0.46,2023-05-01,Neutral,Condición Neutral
+MJJ,2023,6,28.36,0.73,2023-06-01,El Niño,El Niño 2023/24
+JJA,2023,7,28.29,1.0,2023-07-01,El Niño,El Niño 2023/24
+JAS,2023,8,28.21,1.25,2023-08-01,El Niño,El Niño 2023/24
+ASO,2023,9,28.26,1.5,2023-09-01,El Niño,El Niño 2023/24
+SON,2023,10,28.45,1.74,2023-10-01,El Niño,El Niño 2023/24
+OND,2023,11,28.55,1.9,2023-11-01,El Niño,El Niño 2023/24
+NDJ,2023,12,28.55,1.99,2023-12-01,El Niño,El Niño 2023/24
+DJF,2024,1,28.38,1.84,2024-01-01,El Niño,El Niño 2023/24
+JFM,2024,2,28.3,1.53,2024-02-01,El Niño,El Niño 2023/24
+FMA,2024,3,28.4,1.18,2024-03-01,El Niño,El Niño 2023/24
+MAM,2024,4,28.4,0.77,2024-04-01,El Niño,El Niño 2023/24
+AMJ,2024,5,28.23,0.43,2024-05-01,Neutral,Condición Neutral
+MJJ,2024,6,27.8,0.18,2024-06-01,Neutral,Condición Neutral
+JJA,2024,7,27.35,0.06,2024-07-01,Neutral,Condición Neutral
+JAS,2024,8,26.92,-0.04,2024-08-01,Neutral,Condición Neutral
+ASO,2024,9,26.64,-0.12,2024-09-01,Neutral,Condición Neutral
+SON,2024,10,26.52,-0.19,2024-10-01,Neutral,Condición Neutral
+OND,2024,11,26.35,-0.29,2024-11-01,Neutral,Condición Neutral
+NDJ,2024,12,26.13,-0.43,2024-12-01,Neutral,Condición Neutral
+DJF,2025,1,26.09,-0.46,2025-01-01,Neutral,Condición Neutral
+JFM,2025,2,26.56,-0.22,2025-02-01,Neutral,Condición Neutral
+FMA,2025,3,27.15,-0.08,2025-03-01,Neutral,Condición Neutral
+MAM,2025,4,27.65,0.02,2025-04-01,Neutral,Condición Neutral
+AMJ,2025,5,27.76,-0.04,2025-05-01,Neutral,Condición Neutral
+MJJ,2025,6,27.61,-0.02,2025-06-01,Neutral,Condición Neutral
+JJA,2025,7,27.18,-0.11,2025-07-01,Neutral,Condición Neutral
+JAS,2025,8,26.7,-0.26,2025-08-01,Neutral,Condición Neutral
+ASO,2025,9,26.33,-0.43,2025-09-01,Neutral,Condición Neutral
+SON,2025,10,26.14,-0.57,2025-10-01,Neutral,Condición Neutral
+OND,2025,11,26.04,-0.61,2025-11-01,Neutral,Condición Neutral
+NDJ,2025,12,25.96,-0.6,2025-12-01,Neutral,Condición Neutral
+DJF,2026,1,26.15,-0.39,2026-01-01,Neutral,Condición Neutral
+JFM,2026,2,26.57,-0.21,2026-02-01,Neutral,Condición Neutral
+FMA,2026,3,27.34,0.11,2026-03-01,Neutral,Condición Neutral
+MAM,2026,4,28.09,0.46,2026-04-01,Neutral,Condición Neutral
+AMJ,2026,5,28.74,0.95,2026-05-01,El Niño,El Niño 2026
+MJJ,2026,6,29.02,1.39,2026-06-01,El Niño,El Niño 2026
+JJA,2026,7,29.09,1.8,2026-07-01,El Niño,El Niño 2026
+JAS,2026,8,29.12,2.16,2026-08-01,El Niño,El Niño 2026
+ASO,2026,9,29.28,2.51,2026-09-01,El Niño,El Niño 2026
