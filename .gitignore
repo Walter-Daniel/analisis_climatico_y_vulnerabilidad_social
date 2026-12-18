@@ -42,6 +42,9 @@ dist/
 *.log
 *.tmp
 
+# Notas personales de presentación
+speech_presentacion.txt
+
 # Sistema operativo (Windows / macOS)
 Thumbs.db
 ehthumbs.db
